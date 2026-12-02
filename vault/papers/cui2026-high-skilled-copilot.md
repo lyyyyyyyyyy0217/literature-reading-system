@@ -12,7 +12,7 @@ tags: [生成式AI, Copilot, 软件开发, 生产力, 高技能工作, 技能差
 
 ## 来源与阅读范围
 - 来源：*Management Science* 72(11): 9408-9420（2026）；工作稿见 MIT 经济学系 `draft_copilot_experiments.pdf`（Feb/Jun 2025）
-- 实际阅读范围：全文精读，已核对 §4.2 Table 2（主结果）与 §5 Figure 6（异质性）；页码为 MIT 工作稿 PDF 文件页序
+- 实际阅读范围：全文精读，已核对 §4.2 Table 3（主结果，旧 28 页工作稿编号为 Table 2）与 §5 Figure 6（异质性）；页码为作者主页接近期刊版 PDF（38 页）文件页序
 
 ## 研究问题
 生成式 AI（GitHub Copilot 编码助手）是否提升了**高技能知识工作者——软件开发者**的生产力？收益在"经验/资历"维度上如何分布：是低经验者获益更多（AI 拉平差距），还是高生产力者获益更多（AI 拉大差距）？
@@ -31,7 +31,7 @@ tags: [生成式AI, Copilot, 软件开发, 生产力, 高技能工作, 技能差
 - 识别假设：随机分配保证工具变量外生性；使用一阶段/两阶段估计处理"并非所有获权限者都实际使用"的依从问题。
 
 ## 主要发现
-- **主结果（§4.2，Table 2，第 12 页）**：使用 Copilot 使每周完成的 Pull Requests 数增加 **26.08%（SE 10.3%），5% 显著**；代码编译次数 +**38.38%（SE 12.55%），1% 显著**。
+- **主结果（§4.2，Table 3，第 12 页；旧 28 页工作稿编号为 Table 2）**：使用 Copilot 使每周完成的 Pull Requests 数增加 **26.08%（SE 10.3%），5% 显著**；代码编译次数 +**38.38%（SE 12.55%），1% 显著**。
 - **次要结果**：代码提交数 +13.55%（SE 10.0%），**方向为正但不显著（无星号）**。
 - **异质性（§5，Figure 6，第 16–17 页；本作业最关键）**：Copilot 的产出增益对**短任期、初级、低生产力**开发者更强——短任期 +27%~39% vs 长任期 +8%~13%，初级 +21%~40% vs 高级 +7%~16%。**但该异质性统计上不显著**：组间差异 p 值 0.13~0.65，作者原文自述 "noisy and not statistically significant at conventional levels"（§5 正文）与 "the difference is typically not statistically significant"（Figure 6 Notes）。
 - 与文献对照：作者明确把结论归入"AI 帮助低能力/低经验者更多"的一类（同 [[brynjolfsson2023-generative-ai-at-work]]、[[noy-zhang2023-productivity-genai]]），并**主动点名反向证据**（Otis et al. 2024、Toner-Rodgers 2024 发现高生产力者获益最多），构成第二轮的靶子。
